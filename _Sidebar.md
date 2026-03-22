@@ -1,4 +1,4 @@
-### 📚 SDK Documentation
+### 📚 SDK
 
 - [🏠 Home](Home)
 - [🚀 Getting Started](Getting-Started)
@@ -8,10 +8,14 @@
 - [🤖 AI Chatbot Tutorial](AI-Chatbot-Tutorial)
 - [⚠️ Error Handling](Error-Handling)
 - [❓ FAQ](FAQ)
-- [🇨🇳 中文文档](Chinese-Docs)
 
-### 🚀 weixin-bot (CLI)
+### 🚀 weixin-bot CLI
 
-- [Quick Start](weixin-bot-Quick-Start)
-- [AI Providers](weixin-bot-AI-Providers)
-- [Commands](weixin-bot-Commands)
+- [⚡ Quick Start](weixin-bot-Quick-Start)
+- [🧠 AI Providers](weixin-bot-AI-Providers)
+- [📝 Commands](weixin-bot-Commands)
+- [🔒 Security](weixin-bot-Security)
+
+### 🇨🇳 中文
+
+- [中文文档](Chinese-Docs)
