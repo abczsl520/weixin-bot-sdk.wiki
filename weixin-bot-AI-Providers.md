@@ -22,7 +22,7 @@ These are standard AI chat APIs — send text, get text back.
 ### OpenAI
 
 ```bash
-npx weixin-bot --provider openai --api-key sk-xxx --model gpt-4o
+npx wx-ai-bot --provider openai --api-key sk-xxx --model gpt-4o
 ```
 
 Default model: `gpt-4o-mini`. Get key: https://platform.openai.com/api-keys
@@ -30,7 +30,7 @@ Default model: `gpt-4o-mini`. Get key: https://platform.openai.com/api-keys
 ### Claude (Anthropic)
 
 ```bash
-npx weixin-bot --provider claude --api-key sk-ant-xxx --model claude-sonnet-4-20250514
+npx wx-ai-bot --provider claude --api-key sk-ant-xxx --model claude-sonnet-4-20250514
 ```
 
 Default model: `claude-sonnet-4-20250514`. Uses native Claude Messages API. Get key: https://console.anthropic.com/
@@ -38,7 +38,7 @@ Default model: `claude-sonnet-4-20250514`. Uses native Claude Messages API. Get 
 ### Gemini (Google)
 
 ```bash
-npx weixin-bot --provider gemini --api-key xxx --model gemini-2.0-flash
+npx wx-ai-bot --provider gemini --api-key xxx --model gemini-2.0-flash
 ```
 
 Default model: `gemini-2.0-flash`. Free tier available! Get key: https://aistudio.google.com/apikey
@@ -47,7 +47,7 @@ Default model: `gemini-2.0-flash`. Free tier available! Get key: https://aistudi
 
 ```bash
 ollama serve  # Make sure Ollama is running
-npx weixin-bot --provider ollama --model llama3
+npx wx-ai-bot --provider ollama --model llama3
 ```
 
 Default URL: `http://localhost:11434/v1`. Free, runs locally. Install: https://ollama.ai
@@ -55,7 +55,7 @@ Default URL: `http://localhost:11434/v1`. Free, runs locally. Install: https://o
 ### Custom (Any OpenAI-compatible API)
 
 ```bash
-npx weixin-bot --provider custom --base-url https://my-proxy.com/v1 --api-key xxx --model my-model
+npx wx-ai-bot --provider custom --base-url https://my-proxy.com/v1 --api-key xxx --model my-model
 ```
 
 Works with: OpenRouter, Together AI, Groq, vLLM, text-generation-webui, any proxy.
@@ -70,7 +70,7 @@ These are **not** regular chatbots. They're **coding agents** that can read file
 
 ```bash
 # Requires: npm i -g @openai/codex
-npx weixin-bot --provider codex --api-key sk-xxx
+npx wx-ai-bot --provider codex --api-key sk-xxx
 ```
 
 Send a WeChat message like "create a Python script that downloads images from a URL" and Codex will actually write the code.
@@ -84,7 +84,7 @@ Send a WeChat message like "create a Python script that downloads images from a 
 
 ```bash
 # Requires: npm i -g @anthropic-ai/claude-code
-npx weixin-bot --provider claude-code --api-key sk-ant-xxx
+npx wx-ai-bot --provider claude-code --api-key sk-ant-xxx
 ```
 
 Same idea as Codex, but powered by Claude. Send coding tasks via WeChat.

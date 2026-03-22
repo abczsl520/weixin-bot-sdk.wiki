@@ -3,7 +3,7 @@
 ## CLI Options
 
 ```
-npx weixin-bot [options]
+npx wx-ai-bot [options]
 
 Options:
   --provider <name>   openai | claude | gemini | ollama | codex | claude-code | custom

@@ -67,7 +67,7 @@ bot.on('message', async (msg) => {
 ### 一键启动
 
 ```bash
-npx weixin-bot
+npx wx-ai-bot
 ```
 
 扫码 → 选 AI → 搞定。

@@ -5,7 +5,7 @@ Get a WeChat AI chatbot running in 30 seconds. No coding required.
 ## Install & Run
 
 ```bash
-npx weixin-bot
+npx wx-ai-bot
 ```
 
 That's it. First time? The interactive setup walks you through:
@@ -35,28 +35,28 @@ No need to open a browser. The QR code renders right in your terminal:
 
 ```bash
 # OpenAI
-npx weixin-bot --provider openai --api-key sk-xxx
+npx wx-ai-bot --provider openai --api-key sk-xxx
 
 # Claude
-npx weixin-bot --provider claude --api-key sk-ant-xxx
+npx wx-ai-bot --provider claude --api-key sk-ant-xxx
 
 # Local Ollama (free!)
-npx weixin-bot --provider ollama --model llama3
+npx wx-ai-bot --provider ollama --model llama3
 
 # Codex agent (writes actual code!)
-npx weixin-bot --provider codex --api-key sk-xxx
+npx wx-ai-bot --provider codex --api-key sk-xxx
 
 # Claude Code agent
-npx weixin-bot --provider claude-code --api-key sk-ant-xxx
+npx wx-ai-bot --provider claude-code --api-key sk-ant-xxx
 
 # Any OpenAI-compatible API
-npx weixin-bot --provider custom --base-url https://my-proxy.com/v1 --api-key xxx
+npx wx-ai-bot --provider custom --base-url https://my-proxy.com/v1 --api-key xxx
 
 # Echo mode (no AI)
-npx weixin-bot --echo
+npx wx-ai-bot --echo
 
 # Environment variables
-OPENAI_API_KEY=sk-xxx npx weixin-bot
+OPENAI_API_KEY=sk-xxx npx wx-ai-bot
 ```
 
 ## Auto-Reconnect
@@ -83,7 +83,7 @@ docker run -it -v weixin-bot-data:/home/botuser/.weixin-bot weixin-bot --provide
 ## Re-login
 
 ```bash
-npx weixin-bot --login
+npx wx-ai-bot --login
 ```
 
 ## Reset Config

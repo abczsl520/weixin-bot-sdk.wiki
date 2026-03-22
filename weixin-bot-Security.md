@@ -97,7 +97,7 @@ docker run -it \
 
 1. **Use environment variables** for API keys when possible:
    ```bash
-   OPENAI_API_KEY=sk-xxx npx weixin-bot
+   OPENAI_API_KEY=sk-xxx npx wx-ai-bot
    ```
 
 2. **Rotate API keys** periodically

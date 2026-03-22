@@ -7,7 +7,7 @@ Welcome! This is the complete documentation for the WeChat Bot ecosystem.
 | Project | For Who | What It Does |
 |---------|---------|-------------|
 | **[weixin-bot-sdk](https://github.com/abczsl520/weixin-bot-sdk)** | Developers | Full SDK — build custom bots with media, TypeScript, events |
-| **[weixin-bot](https://github.com/abczsl520/weixin-bot)** | Everyone | One-command AI bot — `npx weixin-bot` and you're live |
+| **[weixin-bot](https://github.com/abczsl520/weixin-bot)** | Everyone | One-command AI bot — `npx wx-ai-bot` and you're live |
 
 Both are built on WeChat's **official iLink Bot API**. Zero ban risk. Zero dependencies.
 
