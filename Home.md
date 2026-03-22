@@ -1,8 +1,15 @@
 # 🤖 weixin-bot-sdk Wiki
 
-Welcome! This wiki covers everything you need to build WeChat bots with `weixin-bot-sdk`.
+Welcome! This wiki covers everything you need to build WeChat bots.
 
-## Quick Navigation
+## Projects
+
+| Project | Description | Link |
+|---------|-------------|------|
+| **weixin-bot-sdk** | Full SDK for developers — media, TypeScript, event-driven | [GitHub](https://github.com/abczsl520/weixin-bot-sdk) |
+| **weixin-bot** | One-command AI bot — `npx weixin-bot` and you're live | [GitHub](https://github.com/abczsl520/weixin-bot) |
+
+## SDK Documentation
 
 | Page | Description |
 |------|-------------|
@@ -15,24 +22,10 @@ Welcome! This wiki covers everything you need to build WeChat bots with `weixin-
 | [FAQ](FAQ) | Frequently asked questions |
 | [中文文档](Chinese-Docs) | 中文使用指南 |
 
-## What is this?
+## weixin-bot (CLI) Documentation
 
-`weixin-bot-sdk` is an unofficial, standalone SDK for WeChat's **iLink Bot API**. It lets you build WeChat bots with pure Node.js — no WeChat PC client, no protocol hacking, no binary dependencies.
-
-```js
-import { WeixinBot } from 'weixin-bot-sdk';
-
-const bot = new WeixinBot();
-bot.on('message', (msg) => bot.reply(msg, 'Hello!'));
-await bot.login({ onQrCode: (url) => console.log(url) });
-bot.start();
-```
-
-## Key Features
-
-- ✅ Official WeChat API (no ban risk)
-- ✅ Zero dependencies
-- ✅ Full TypeScript support
-- ✅ Send/receive text, images, videos, files, voice
-- ✅ Event-driven architecture
-- ✅ Auto credential persistence
+| Page | Description |
+|------|-------------|
+| [weixin-bot Quick Start](weixin-bot-Quick-Start) | One-command setup guide |
+| [weixin-bot AI Providers](weixin-bot-AI-Providers) | Configure OpenAI, Claude, Gemini, Ollama |
+| [weixin-bot Commands](weixin-bot-Commands) | CLI options and slash commands |

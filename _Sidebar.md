@@ -1,4 +1,4 @@
-### 📚 Navigation
+### 📚 SDK Documentation
 
 - [🏠 Home](Home)
 - [🚀 Getting Started](Getting-Started)
@@ -9,3 +9,9 @@
 - [⚠️ Error Handling](Error-Handling)
 - [❓ FAQ](FAQ)
 - [🇨🇳 中文文档](Chinese-Docs)
+
+### 🚀 weixin-bot (CLI)
+
+- [Quick Start](weixin-bot-Quick-Start)
+- [AI Providers](weixin-bot-AI-Providers)
+- [Commands](weixin-bot-Commands)
